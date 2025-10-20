@@ -9,5 +9,25 @@ h1 {
 }
 /* Start here by styling the main div section */
 .main {
+    background-color: beige;
+    width: fit-content;
+    padding: 200px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 20px dotted orange;
+    font-size: 80px;
+}
+
+.square::after {
+    content: "??";
+
+}
+
+.square:hover {
+    background-color: orange;
     
+}
+
+.square {
+    padding: 50px;
 }
